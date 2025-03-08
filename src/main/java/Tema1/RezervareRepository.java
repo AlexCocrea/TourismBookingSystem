@@ -1,4 +1,8 @@
 package Tema1;
 
-public class RezervareRepository {
+import java.util.List;
+
+public interface RezervareRepository {
+    void saveRezervare(Rezervare rezervare);
+    List<Rezervare> getRezervari();
 }
