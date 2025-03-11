@@ -2,7 +2,7 @@ package Tema1;
 
 import java.time.LocalTime;
 
-public class Excursie {
+public class Excursie implements Entity<Integer> {
     private int id;
     private String obiectiv;
     private String firmaTransport;
@@ -19,7 +19,7 @@ public class Excursie {
         this.locuriDisponibile = locuriDisponibile;
     }
 
-    public int getId() {
+    public Integer getId() {
         return id;
     }
 

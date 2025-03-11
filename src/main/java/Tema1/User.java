@@ -1,6 +1,6 @@
 package Tema1;
 
-public class User {
+public class User implements Entity <String>{
     private String username;
     private String password;
 
@@ -9,6 +9,9 @@ public class User {
         this.password = password;
     }
 
+    public String getId(){
+        return username;
+    }
     public String getUsername() {
         return username;
     }

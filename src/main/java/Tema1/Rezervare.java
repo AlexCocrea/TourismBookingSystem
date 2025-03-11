@@ -1,6 +1,6 @@
 package Tema1;
 
-public class Rezervare {
+public class Rezervare implements Entity<Integer>{
     private int id;
     private String numeClient;
     private String telefon;
@@ -15,7 +15,7 @@ public class Rezervare {
         this.excursie = excursie;
     }
 
-    public int getId() {
+    public  Integer getId() {
         return id;
     }
 
