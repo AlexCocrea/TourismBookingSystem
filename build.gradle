@@ -1,10 +1,14 @@
 plugins {
     id 'java'
+    id 'application'
+    id 'org.openjfx.javafxplugin' version '0.1.0'
 }
 
 group = 'org.example'
 version = '1.0-SNAPSHOT'
 
+sourceCompatibility = '17'
+targetCompatibility = '17'
 repositories {
     mavenCentral()
 }
@@ -12,8 +16,19 @@ repositories {
 dependencies {
     testImplementation platform('org.junit:junit-bom:5.10.0')
     testImplementation 'org.junit.jupiter:junit-jupiter'
+    implementation 'org.xerial:sqlite-jdbc:3.41.2.2'
+    implementation 'org.mindrot:jbcrypt:0.4'
+    implementation 'org.openjfx:javafx-controls:17'
+    implementation 'org.openjfx:javafx-fxml:17'
+    implementation 'org.openjfx:javafx-graphics:17'
+    implementation 'org.xerial:sqlite-jdbc:3.41.2.2'
+    implementation 'org.mindrot:jbcrypt:0.4'
 }
 
-test {
-    useJUnitPlatform()
+javafx {
+    version = "17"
+    modules = [ 'javafx.controls', 'javafx.fxml' ]
+}
+application {
+    mainClass = 'Tema1.MainApp'
 }
