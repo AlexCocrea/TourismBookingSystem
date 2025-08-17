@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="javafx-sdk-24">
+    <CLASSES>
+      <root url="jar://$USER_HOME$/Desktop/javafx-sdk-24/lib/javafx.fxml.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="file://$USER_HOME$/Desktop/javafx-sdk-24" />
+    </SOURCES>
+    <jarDirectory url="file://$USER_HOME$/Desktop/javafx-sdk-24" recursive="false" type="SOURCES" />
+  </library>
+</component>
