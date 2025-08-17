@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\ClientPtJava\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B289B3A2-912A-4D36-B9F8-D9FE2FFA5AF4}|ClientPtJava\\ServerPtJava.csproj|c:\\users\\user\\source\\repos\\clientptjava\\clientptjava\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B289B3A2-912A-4D36-B9F8-D9FE2FFA5AF4}|ClientPtJava\\ServerPtJava.csproj|solutionrelative:clientptjava\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\ClientPtJava\\ClientPtJava\\Program.cs",
+              "RelativeDocumentMoniker": "ClientPtJava\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\ClientPtJava\\ClientPtJava\\Program.cs",
+              "RelativeToolTip": "ClientPtJava\\Program.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T09:14:53.712Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

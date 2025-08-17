@@ -1,0 +1,15 @@
+C:\Users\User\source\repos\ClientPtJava\ClientPtJava\bin\Debug\net8.0\ServerPtJava.exe
+C:\Users\User\source\repos\ClientPtJava\ClientPtJava\bin\Debug\net8.0\ServerPtJava.deps.json
+C:\Users\User\source\repos\ClientPtJava\ClientPtJava\bin\Debug\net8.0\ServerPtJava.runtimeconfig.json
+C:\Users\User\source\repos\ClientPtJava\ClientPtJava\bin\Debug\net8.0\ServerPtJava.dll
+C:\Users\User\source\repos\ClientPtJava\ClientPtJava\bin\Debug\net8.0\ServerPtJava.pdb
+C:\Users\User\source\repos\ClientPtJava\ClientPtJava\obj\Debug\net8.0\ServerPtJava.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\ClientPtJava\ClientPtJava\obj\Debug\net8.0\ServerPtJava.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\ClientPtJava\ClientPtJava\obj\Debug\net8.0\ServerPtJava.AssemblyInfo.cs
+C:\Users\User\source\repos\ClientPtJava\ClientPtJava\obj\Debug\net8.0\ServerPtJava.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\ClientPtJava\ClientPtJava\obj\Debug\net8.0\ServerPtJava.sourcelink.json
+C:\Users\User\source\repos\ClientPtJava\ClientPtJava\obj\Debug\net8.0\ServerPtJava.dll
+C:\Users\User\source\repos\ClientPtJava\ClientPtJava\obj\Debug\net8.0\refint\ServerPtJava.dll
+C:\Users\User\source\repos\ClientPtJava\ClientPtJava\obj\Debug\net8.0\ServerPtJava.pdb
+C:\Users\User\source\repos\ClientPtJava\ClientPtJava\obj\Debug\net8.0\ServerPtJava.genruntimeconfig.cache
+C:\Users\User\source\repos\ClientPtJava\ClientPtJava\obj\Debug\net8.0\ref\ServerPtJava.dll
