@@ -8,23 +8,23 @@ import java.util.stream.Collectors;
 import java.util.stream.StreamSupport;
 
 public class ExcursieService {
-    private IExcursieRepository excursieRepository;
+    private IExcursieRepository excursieHibernateRepository;
 
-    public ExcursieService(IExcursieRepository excursieRepository) {
-        this.excursieRepository = excursieRepository;
+    public ExcursieService(IExcursieRepository excursieHibernateRepository) {
+        this.excursieHibernateRepository = excursieHibernateRepository;
     }
 
     public List<Excursie> getAllExcursii() {
-        return (List<Excursie>) excursieRepository.findAll();
+        return (List<Excursie>) excursieHibernateRepository.findAll();
     }
 
     public void rezervaLocuri(int excursieId, String numeClient, String telefon, int nrBilete) {
-        Excursie excursie = excursieRepository.findById(excursieId);
+        Excursie excursie = excursieHibernateRepository.findById(excursieId);
         if (excursie != null) {
             if (excursie.getLocuriDisponibile() >= nrBilete) {
                 excursie.rezervaLocuri(nrBilete);
-                excursieRepository.updateLocuriDisponibile(excursie);
-                excursieRepository.adaugaRezervare(excursieId, numeClient, telefon, nrBilete);
+                excursieHibernateRepository.updateLocuriDisponibile(excursie);
+                excursieHibernateRepository.adaugaRezervare(excursieId, numeClient, telefon, nrBilete);
             } else {
                 throw new IllegalArgumentException("Nu sunt suficiente locuri disponibile!");
             }
@@ -32,7 +32,7 @@ public class ExcursieService {
     }
 
     public List<Excursie> searchExcursii(String obiectiv, LocalTime startTime, LocalTime endTime) {
-        Iterable<Excursie> allExcursiiIterable = excursieRepository.findAll();
+        Iterable<Excursie> allExcursiiIterable = excursieHibernateRepository.findAll();
         List<Excursie> allExcursii = StreamSupport.stream(allExcursiiIterable.spliterator(), false)
                 .collect(Collectors.toList());
         List<Excursie> result = new ArrayList<>();

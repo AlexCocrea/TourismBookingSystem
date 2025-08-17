@@ -84,6 +84,9 @@ public class RezervareRepository implements IRezervareRepository {
     }
 
     public Optional<Rezervare> delete(Integer id) {
+        Optional<Rezervare> rezervare = findOne(id);
+        if (rezervare.isEmpty()) return Optional.empty();
+
         String sql = "DELETE FROM Rezervari WHERE id = ?";
         try (Connection connection = ConnectionManager.getConnection();
              PreparedStatement statement = connection.prepareStatement(sql)) {
@@ -91,13 +94,14 @@ public class RezervareRepository implements IRezervareRepository {
             statement.setInt(1, id);
             int rowsAffected = statement.executeUpdate();
             if (rowsAffected > 0) {
-                return Optional.empty();
+                return rezervare;
             }
         } catch (SQLException e) {
             e.printStackTrace();
         }
         return Optional.empty();
     }
+
 
     public Optional<Rezervare> update(Rezervare entity) {
         String sql = "UPDATE Rezervari SET numeClient = ?, telefon = ?, nrBilete = ?, idExcursie = ? WHERE id = ?";
@@ -112,12 +116,12 @@ public class RezervareRepository implements IRezervareRepository {
 
             int rowsAffected = statement.executeUpdate();
             if (rowsAffected > 0) {
-                return Optional.empty();
+                return Optional.of(entity);
             }
         } catch (SQLException e) {
             e.printStackTrace();
         }
-        return Optional.of(entity);
+        return Optional.empty();
     }
 
     public Iterable<Rezervare> findByExcursieId(int idExcursie) {

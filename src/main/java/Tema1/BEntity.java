@@ -1,6 +1,6 @@
 package Tema1;
 
-public interface Entity<ID> {
+public interface BEntity<ID> {
     ID getId();
 }
 

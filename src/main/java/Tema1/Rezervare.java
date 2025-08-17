@@ -1,11 +1,27 @@
 package Tema1;
 
-public class Rezervare implements Entity<Integer>{
+import jakarta.persistence.*;
+
+@Entity
+@Table(name = "Rezervari")
+public class Rezervare implements BEntity<Integer> {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private int id;
+
+    @Column(name = "numeClient")
     private String numeClient;
+
     private String telefon;
+
+    @Column(name = "nrBilete")
     private int nrBilete;
+
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "excursieId")
     private Excursie excursie;
+
+    public Rezervare() {}
 
     public Rezervare(int id, String numeClient, String telefon, int nrBilete, Excursie excursie) {
         this.id = id;
@@ -15,7 +31,7 @@ public class Rezervare implements Entity<Integer>{
         this.excursie = excursie;
     }
 
-    public  Integer getId() {
+    public Integer getId() {
         return id;
     }
 

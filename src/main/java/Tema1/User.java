@@ -1,6 +1,6 @@
 package Tema1;
 
-public class User implements Entity <String>{
+public class User implements BEntity <String>{
     private String username;
     private String password;
 

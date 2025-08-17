@@ -10,10 +10,12 @@ import javafx.stage.Stage;
 public class RezervareWindow extends Stage {
     private Excursie excursie;
     private ExcursieService excursieService;
+    private ExcursiiWindow mainWindow;
 
-    public RezervareWindow(Excursie excursie, ExcursieService excursieService) {
+    public RezervareWindow(Excursie excursie, ExcursieService excursieService, ExcursiiWindow mainWindow) {
         this.excursie = excursie;
         this.excursieService = excursieService;
+        this.mainWindow = mainWindow;
 
         VBox vbox = new VBox(10);
 
@@ -35,6 +37,7 @@ public class RezervareWindow extends Stage {
 
             excursieService.rezervaLocuri(excursie.getId(), nume, telefon, nrBilete);
             this.close();
+            mainWindow.reloadExcursii();
         });
 
         vbox.getChildren().addAll(titleLabel, numeField, telefonField, bileteField, confirmaButton);
